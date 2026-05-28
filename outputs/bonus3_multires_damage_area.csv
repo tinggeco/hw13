@@ -1,0 +1,3 @@
+sensor,resolution_m,damage_threshold,estimated_damage_area_ha
+Landsat,30,Delta NDVI < -0.15,7006.762715257618
+Sentinel-2,10,Delta NDVI < -0.15,7947.297063134657
